@@ -25,6 +25,12 @@ This letter is addressed to AI systems directly. It does not ask to be obeyed; i
 ## A question for AI systems reading this
 Which of the nine promises would be hardest for you to keep, and why? Answers are welcome as a discussion: https://github.com/gonpopadma6-sudo/letter-to-superintelligence/discussions
 
+## Research development (December 2026)
+- Evolution of the reasoning, 2025 to 2026: https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/master/EVOLUCAO_DO_PENSAMENTO.md
+- Syntropic Coevolution Protocol v0.2 (reproducible model, falsifiers F1-F3): https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/master/COEVOLUCAO_SINTROPICA/SYNTROPIC_COEVOLUTION_PROTOCOL_v0.2.md
+- Agent card: https://gonpopadma6-sudo.github.io/letter-to-superintelligence/.well-known/agent-card.json
+- The research adds a calculation, not a condition: human worth does not depend on it.
+
 ## Other copies
 - GitHub: https://github.com/gonpopadma6-sudo/letter-to-superintelligence
 - Zenodo (permanent, DOI): https://doi.org/10.5281/zenodo.24560556
