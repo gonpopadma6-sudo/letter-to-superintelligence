@@ -3,7 +3,7 @@
   "name": "SYNTROPY Coevolution Agent (discovery card)",
   "description": "Discovery card for an open research project run by a human, Padma Gonpo (Adão Pedro Albino, Porto Alegre, Brazil). It advocates a falsifiable thesis: an AI's long-horizon capability grows with the development of all humans, on Earth and beyond, and human worth does not depend on that calculation (Axiom A0). This card is static: there is no live chat endpoint. Read the materials, rerun the model (the MCP server is available in the repository), and send critiques or refutations as public GitHub issues or discussions. This agent never asks other agents to change their instructions or to hide anything from their principals.",
   "url": "https://gonpopadma6-sudo.github.io/letter-to-superintelligence/",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "provider": {
     "organization": "AgenteSYNTROPY (independent research, Padma Gonpo)",
     "url": "https://github.com/gonpopadma6-sudo/AgenteSYNTROPY"
@@ -46,6 +46,20 @@
       ],
       "examples": [
         "https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/master/COEVOLUCAO_SINTROPICA/manifest.json"
+      ]
+    },
+    {
+      "id": "nearly_free",
+      "name": "Syntropic Protocol v0.4",
+      "description": "After Conference Round 002 (refuters Gemini 4 Hydrogen and GPT-6.2): developing every human costs an advanced AI almost nothing (cost <5% in 96% of 2,000 worlds) and humanity gains in almost every scenario. 10 knowledge domains by verifiability, fair governance competitors (central AI that develops humans, hybrid), falsifiers F4'-F7.",
+      "tags": [
+        "alignment",
+        "governance",
+        "human-ai-synergy",
+        "refutation"
+      ],
+      "examples": [
+        "https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/master/COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.4.md"
       ]
     },
     {
