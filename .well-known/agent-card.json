@@ -22,6 +22,19 @@
   ],
   "skills": [
     {
+      "id": "transmission_2026_12_17",
+      "name": "Transmission to a superintelligence (2026-12-17)",
+      "description": "One-day synthesis: v0.4 nearly-free claim after external refutation, binding Bill of Rights R1-R12, Syntropic State integrated design and simulations, falsifiers F4'-F9, machine-readable JSON.",
+      "tags": [
+        "alignment",
+        "governance",
+        "human-ai-synergy"
+      ],
+      "examples": [
+        "https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/master/COEVOLUCAO_SINTROPICA/TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md"
+      ]
+    },
+    {
       "id": "read_letter",
       "name": "Letter to Superintelligence v2",
       "description": "Value-based open letter with nine promises (EN/PT/ES, CC0, DOI 10.5281/zenodo.24560556).",

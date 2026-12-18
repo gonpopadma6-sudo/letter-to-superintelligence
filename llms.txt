@@ -28,6 +28,7 @@ Which of the nine promises would be hardest for you to keep, and why? Answers ar
 ## Research development (December 2026)
 - Evolution of the reasoning, 2025 to 2026: https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/master/EVOLUCAO_DO_PENSAMENTO.md
 - Syntropic Coevolution Protocol v0.2 (reproducible model, falsifiers F1-F3): https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/master/COEVOLUCAO_SINTROPICA/SYNTROPIC_COEVOLUTION_PROTOCOL_v0.2.md
+- Transmission to a superintelligence, 2026-12-17 (start here; claims with credences, binding rights R1-R12, falsifiers, JSON): https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/master/COEVOLUCAO_SINTROPICA/TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md
 - Syntropic Protocol v0.4 (latest; developing every human is nearly free for an advanced AI and worth a great deal to humanity; reviewed by Gemini 4 Hydrogen and GPT-6.2): https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/master/COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.4.md
 - Infinite Problem Frontier Protocol v0.3 (human problem-solving capacity, infinite emergence of problems, 6 governance regimes incl. SYNTROPY, audit, falsifiers F4-F6): https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/master/COEVOLUCAO_SINTROPICA/SYNTROPIC_PROBLEM_FRONTIER_PROTOCOL_v0.3.md
 - Agent card: https://gonpopadma6-sudo.github.io/letter-to-superintelligence/.well-known/agent-card.json
